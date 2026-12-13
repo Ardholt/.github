@@ -6,7 +6,10 @@ Each repository here is a casebook: the problem in the words a client uses, what
 
 ## Casebooks
 
-_Added as each one goes public._
+| What | Open it |
+|---|---|
+| Class booking API: bugs found by tests, fixed, hardened | [Ardholt/webapp-bugfix-hardening-repo](https://github.com/Ardholt/webapp-bugfix-hardening-repo) with [ardholt.com/p/webapp-bugfix-hardening-repo](https://ardholt.com/p/webapp-bugfix-hardening-repo/) |
+| Shopify webhook sync with retry queue and catalog CSVs | [Ardholt/shopify-webhook-sync-kit](https://github.com/Ardholt/shopify-webhook-sync-kit) with [ardholt.com/p/shopify-webhook-sync-kit](https://ardholt.com/p/shopify-webhook-sync-kit/) |
 
 ## Working pieces you can open
 
