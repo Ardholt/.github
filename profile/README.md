@@ -10,6 +10,8 @@ Each repository here is a casebook: the problem in the words a client uses, what
 |---|---|
 | Class booking API: bugs found by tests, fixed, hardened | [Ardholt/webapp-bugfix-hardening-repo](https://github.com/Ardholt/webapp-bugfix-hardening-repo) with [ardholt.com/p/webapp-bugfix-hardening-repo](https://ardholt.com/p/webapp-bugfix-hardening-repo/) |
 | Shopify webhook sync with retry queue and catalog CSVs | [Ardholt/shopify-webhook-sync-kit](https://github.com/Ardholt/shopify-webhook-sync-kit) with [ardholt.com/p/shopify-webhook-sync-kit](https://ardholt.com/p/shopify-webhook-sync-kit/) |
+| ML notebook with browser demo | [Ardholt/ml-notebook-demo](https://github.com/Ardholt/ml-notebook-demo) with [ardholt.com/p/ml-notebook-demo](https://ardholt.com/p/ml-notebook-demo/) |
+| Scrape to dashboard pipeline | [Ardholt/scrape-to-dashboard](https://github.com/Ardholt/scrape-to-dashboard) with [ardholt.com/p/scrape-to-dashboard](https://ardholt.com/p/scrape-to-dashboard/) |
 
 ## Working pieces you can open
 
