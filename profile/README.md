@@ -1,6 +1,6 @@
 # Ardholt
 
-Websites, WordPress fixes, speed work, Excel and VBA, dashboards, automation, brands and documents, from Genco Doganay's studio in London.
+Ardholt is a London technology company working across cybersecurity, software and artificial intelligence, founded by CEO Genco Doganay.
 
 Each repository here is a casebook: the problem in the words a client uses, what was done about it, and proof you can open (the before and after, the files, the working page).
 
