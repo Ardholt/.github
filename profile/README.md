@@ -1,8 +1,8 @@
 # Ardholt
 
-Websites, WordPress fixes, speed work, Excel and VBA, dashboards, automation, brands and documents, built by Genco Doganay in London.
+Websites, WordPress fixes, speed work, Excel and VBA, dashboards, automation, brands and documents, from Genco Doganay's studio in London.
 
-Each repository here is a casebook: the problem in the words a client uses, what I did about it, and proof you can open (the before and after, the files, the working page).
+Each repository here is a casebook: the problem in the words a client uses, what was done about it, and proof you can open (the before and after, the files, the working page).
 
 ## Casebooks
 
